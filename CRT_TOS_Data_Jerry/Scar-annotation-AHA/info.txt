@@ -1,0 +1,1 @@
+"I was processing the other two studies (CT02 and CT16) the DICOMMs belonged to already processed studies (CLINTRIAL 2 and a pt. named Barnes). The data was already processed in suiteHEART. I have attached the files for y'all to review. I agreed with the contours and LGE analysis."

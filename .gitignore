@@ -1,0 +1,16 @@
+*.zip
+*.mat
+*.dcm
+__pycache__
+*.IMA
+*.pickle
+*.cache
+*.ima
+*.png
+SA_unsorted/
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.jpg
+*.seg
